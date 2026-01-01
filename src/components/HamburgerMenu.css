@@ -1,0 +1,25 @@
+#HumMenu {
+    width: 80vw;
+    margin: 1rem auto;
+    border: solid;
+    padding: 1rem auto;
+}
+
+.item {
+    display: flex;
+    width: 80%;
+    margin: 0.5rem auto;
+}
+
+.item>* {
+    margin: 0 auto;
+}
+
+#addArea {
+    display: flex;
+    margin: 1rem auto;
+}
+
+#addArea>* {
+    margin: 0 auto;
+}

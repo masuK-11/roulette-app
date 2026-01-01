@@ -1,8 +1,9 @@
 import { useState, useEffect, useRef } from "react";
 import "./App.css";
+import HamburgerMenu from "./components/HamburgerMenu";
 
 function App() {
-  const [items] = useState([1, 2, 3, 4, 5, 6, 7, 8]);
+  const [items, setItems] = useState([1, 2, 3, 4, 5, 6, 7, 8]);
 
   const canvasRef = useRef(null);
 
@@ -155,10 +156,14 @@ function App() {
 
   return (
     <>
+      <h1>ドキドキ！<br />お年玉獲得ルーレット</h1>
       <canvas ref={canvasRef} width={300} height={300} />
       <br />
-      <button onClick={startRoulette}>Start</button>
-      <button onClick={stopRoulette}>Stop</button>
+      <div id="buttons">
+        <button onClick={startRoulette}>スタート</button>
+        <button onClick={stopRoulette}>ストップ</button>
+      </div>
+      <HamburgerMenu items={items} setItems={setItems} />
     </>
   );
 }
